@@ -4,8 +4,10 @@ name: Deployed
 # (Bing, Yandex and others) about its pages, read from the live sitemap. Vercel reports each
 # deployment to GitHub with the environment "Production – <project>", and the projects are
 # named after the sites (imgtool, pdftool… and kmra for the hub).
+# Paused: GitHub Actions storage is full, so this no longer runs on each deployment.
+# Run it by hand once storage is back (or restore the deployment_status trigger).
 on:
-  deployment_status:
+  workflow_dispatch:
 
 permissions:
   contents: read
